@@ -38,6 +38,11 @@
   authentication and recovery unverified. sing-box's hostname regex overmatch
   and valid multiline JSON parsing P2 defects remain unresolved.
 
+### License
+
+- Relicense from MIT to [MITNC-1.1](LICENSE) (MIT + No Capture), a
+  source-available license. Copies already released under MIT stay under MIT.
+
 ### Changed — 小主機效率與透明／無痕
 
 - **Gluetun HTTP proxy 固定 stealth**：原預設 `HTTPPROXY_STEALTH=off` 會對每個明文

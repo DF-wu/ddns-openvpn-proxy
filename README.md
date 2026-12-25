@@ -262,4 +262,4 @@ make shellcheck  # 以 pinned ShellCheck image 靜態檢查
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.1](LICENSE)（MIT + No Capture，source-available，並非 OSI 開源授權）
